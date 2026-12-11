@@ -1,11 +1,11 @@
-import React from "react";
-import Logo from "../src/assets/Images/Logo.jpg";
+import { useState } from "react";
+import Header from "./assets/Components/Header";
 
 const App = () => {
+  const [count, Setcount] = useState(0);
   return (
-    <div>
-      <h1 className="text-sm">Hello World!</h1>
-      <img src={Logo}></img>
+    <div className="bg-green-900">
+      <Header />
     </div>
   );
 };
