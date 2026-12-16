@@ -11,8 +11,12 @@
   },
   "dependencies": {
     "axios": "^1.22.0",
+    "normalize-scroll-left": "^0.2.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-scroll": "^1.9.3",
+    "scroll": "^3.0.1",
+    "tailwindcss-no-scrollbar": "^1.0.1"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
