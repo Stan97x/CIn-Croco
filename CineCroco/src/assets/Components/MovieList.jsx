@@ -24,7 +24,7 @@ const MovieList = ({ genreId }) => {
     element.scrollLeft += 500;
   };
   return (
-    <div>
+    <div className="relative">
       <FaChevronLeft
         onClick={() => SliderLeft(elementRef.current)}
         className=" hidden md:block text-white text-[50px] absolute p-2 z-10 mt-[150px] cursor-pointer"
