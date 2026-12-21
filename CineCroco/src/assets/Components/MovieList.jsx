@@ -2,7 +2,8 @@ import React, { useEffect, useState, useRef } from "react";
 import GbobalApi from "../Services/GbobalApi";
 import MovieCard from "./MovieCard";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
-const MovieList = ({ genreId }) => {
+import LMovieCard from "./LMovieCard";
+const MovieList = ({ genreId, index_ }) => {
   //Permet de stocker la liste des films récupérés depuis TMDB.
   const [movieList, setMovieList] = useState([]);
   //- Au chargement du composant, la requête API est exécutée.
@@ -35,10 +36,16 @@ const MovieList = ({ genreId }) => {
       />
       <div
         ref={elementRef}
-        className="flex overflow-x-auto gap-8 pt-5 px-3 pb-10 scrollbar-none"
+        className="flex overflow-x-auto gap-8 pt-5 px-3 pb-4 scrollbar-none"
       >
         {movieList.map((item, index) => (
-          <MovieCard key={item.id} movie={item} />
+          <>
+            {index_ % 3 == 0 ? (
+              <LMovieCard movie={item} />
+            ) : (
+              <MovieCard key={item.id} movie={item} />
+            )}
+          </>
         ))}
       </div>
     </div>

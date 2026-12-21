@@ -22,10 +22,15 @@ const Header = () => {
         <img src={Logo} alt="Logo" className="w-[80px] object-cover" />
         <div className="hidden md:flex  gap-5">
           {menu.map((item) => (
-            <HeaderItem key={item.name} Name={item.name} Icon={item.icon} />
+            <HeaderItem
+              key={item.name}
+              to={item.name}
+              Name={item.name}
+              Icon={item.icon}
+            />
           ))}
         </div>
-        <div className="flex md:hidden gap-6">
+        <div className="flex md:hidden item-center gap-6">
           {menu.map(
             (item, index) =>
               index < 2 && (
